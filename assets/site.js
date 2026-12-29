@@ -106,7 +106,7 @@
         }
         ctx.beginPath();
         ctx.arc(d.x, d.y, 2, 0, Math.PI * 2);
-        ctx.fillStyle = 'rgba(255,255,255,0.15)';
+        ctx.fillStyle = 'rgba(15,118,110,0.12)';
         ctx.fill();
       }
       // links
@@ -118,7 +118,7 @@
             ctx.beginPath();
             ctx.moveTo(dots[i].x, dots[i].y);
             ctx.lineTo(dots[j].x, dots[j].y);
-            ctx.strokeStyle = `rgba(123,92,255,${0.12 * (1 - dist / LINK)})`;
+            ctx.strokeStyle = `rgba(36,33,28,${0.10 * (1 - dist / LINK)})`;
             ctx.lineWidth = 1;
             ctx.stroke();
           }
@@ -129,7 +129,7 @@
     if (!reduceMotion) frame();
     else { // static single render
       frame.length; ctx.clearRect(0,0,W,H);
-      for (const d of dots) { ctx.beginPath(); ctx.arc(d.x,d.y,2,0,Math.PI*2); ctx.fillStyle='rgba(255,255,255,0.15)'; ctx.fill(); }
+      for (const d of dots) { ctx.beginPath(); ctx.arc(d.x,d.y,2,0,Math.PI*2); ctx.fillStyle='rgba(15,118,110,0.12)'; ctx.fill(); }
     }
   }
 

@@ -435,14 +435,14 @@
    ============================================================ */
 
 :root {
-  --bg: #050308;
-  --green: #7b5cff;
-  --blue: #4f6bff;
-  --purple: #9a4dff;
-  --text: #ece9f6;
-  --muted: #9990ad;
-  --card-bg: rgba(255, 255, 255, 0.04);
-  --card-border: rgba(255, 255, 255, 0.08);
+  --bg: #ffffff;
+  --green: #C2410C;
+  --blue: #0F766E;
+  --purple: #A16207;
+  --text: #26211c;
+  --muted: #6b6257;
+  --card-bg: rgba(36, 33, 28, 0.03);
+  --card-border: rgba(36, 33, 28, 0.11);
   --radius: 16px;
   --maxw: 1180px;
 }
@@ -456,9 +456,8 @@ html {
 
 body {
   background:
-    radial-gradient(circle at 78% 14%, rgba(79, 107, 255, 0.14), transparent 40%),
-    radial-gradient(circle at 18% 6%, rgba(123, 92, 255, 0.12), transparent 42%),
-    radial-gradient(circle at 50% 120%, rgba(90, 46, 160, 0.16), transparent 55%),
+    radial-gradient(circle at 78% 10%, rgba(194, 65, 12, 0.05), transparent 42%),
+    radial-gradient(circle at 16% 5%, rgba(15, 118, 110, 0.05), transparent 44%),
     var(--bg);
   background-attachment: fixed;
   color: var(--text);
@@ -473,7 +472,7 @@ body {
 a { color: inherit; text-decoration: none; }
 img { display: block; max-width: 100%; }
 
-::selection { background: rgba(123, 92, 255, 0.25); color: #fff; }
+::selection { background: rgba(194, 65, 12, 0.22); color: inherit; }
 
 .wrap { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 28px; }
 
@@ -485,7 +484,7 @@ img { display: block; max-width: 100%; }
   width: 0%;
   background: var(--green);
   z-index: 1000;
-  box-shadow: 0 0 8px rgba(123, 92, 255, 0.6);
+  box-shadow: 0 0 8px rgba(194, 65, 12, 0.55);
 }
 
 /* ---------- Custom cursor ---------- */
@@ -528,7 +527,7 @@ nav {
   z-index: 900;
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  background: rgba(5, 7, 15, 0.8);
+  background: rgba(255, 255, 255, 0.86);
   box-shadow: 0 2px 24px rgba(0, 0, 0, 0.4);
 }
 nav .wrap {
@@ -549,12 +548,12 @@ nav .wrap {
   color: var(--green);
   letter-spacing: .5px;
 }
-.brand-name { position: relative; font-size: 15px; font-weight: 500; color: #fff; }
+.brand-name { position: relative; font-size: 15px; font-weight: 500; color: var(--text); }
 .brand-tip {
   position: absolute;
   top: calc(100% + 10px); left: 0;
   white-space: nowrap;
-  background: rgba(20, 14, 36, 0.96);
+  background: rgba(255, 255, 255, 0.92);
   border: 1px solid var(--card-border);
   color: var(--text);
   font-size: 12.5px; font-weight: 500;
@@ -572,7 +571,7 @@ nav .wrap {
   position: absolute;
   top: -5px; left: 14px;
   width: 9px; height: 9px;
-  background: rgba(20, 14, 36, 0.96);
+  background: rgba(255, 255, 255, 0.92);
   border-left: 1px solid var(--card-border);
   border-top: 1px solid var(--card-border);
   transform: rotate(45deg);
@@ -618,7 +617,7 @@ nav .wrap {
   white-space: nowrap;
   transition: transform .2s, box-shadow .2s;
 }
-.nav-cta:hover { transform: translateY(-1px); box-shadow: 0 0 20px rgba(123, 92, 255, 0.45); }
+.nav-cta:hover { transform: translateY(-1px); box-shadow: 0 0 20px rgba(194, 65, 12, 0.35); }
 
 .nav-toggle { display: none; }
 
@@ -653,21 +652,21 @@ section { position: relative; z-index: 1; }
   transition: transform .2s, box-shadow .2s, background .2s, border-color .2s;
 }
 .btn-green { background: var(--green); color: var(--bg); font-weight: 700; }
-.btn-green:hover { transform: translateY(-2px); box-shadow: 0 0 22px rgba(123, 92, 255, 0.5); }
+.btn-green:hover { transform: translateY(-2px); box-shadow: 0 0 22px rgba(194, 65, 12, 0.40); }
 .btn-outline { background: transparent; border-color: var(--green); color: var(--green); }
-.btn-outline:hover { background: rgba(123, 92, 255, 0.08); transform: translateY(-2px); }
+.btn-outline:hover { background: rgba(194, 65, 12, 0.07); transform: translateY(-2px); }
 .btn-ghost {
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(36, 33, 28, 0.04);
   border-color: var(--card-border);
   color: var(--text);
   font-size: 13px;
   padding: 9px 14px;
 }
-.btn-ghost:hover { background: rgba(255, 255, 255, 0.09); }
-.btn-blue { color: var(--blue); border-color: rgba(0, 180, 255, 0.4); background: rgba(0, 180, 255, 0.06); font-size: 13px; padding: 9px 14px; }
-.btn-blue:hover { background: rgba(0, 180, 255, 0.12); }
-.btn-purple { color: var(--purple); border-color: rgba(168, 85, 247, 0.4); background: rgba(168, 85, 247, 0.06); font-size: 13px; padding: 9px 14px; }
-.btn-purple:hover { background: rgba(168, 85, 247, 0.12); }
+.btn-ghost:hover { background: rgba(36, 33, 28, 0.07); }
+.btn-blue { color: var(--blue); border-color: rgba(15, 118, 110, 0.45); background: rgba(15, 118, 110, 0.06); font-size: 13px; padding: 9px 14px; }
+.btn-blue:hover { background: rgba(15, 118, 110, 0.11); }
+.btn-purple { color: var(--purple); border-color: rgba(161, 98, 7, 0.32); background: rgba(161, 98, 7, 0.05); font-size: 13px; padding: 9px 14px; }
+.btn-purple:hover { background: rgba(161, 98, 7, 0.10); }
 
 /* ---------- Pills / badges ---------- */
 .pill {
@@ -682,10 +681,10 @@ section { position: relative; z-index: 1; }
   text-transform: uppercase;
 }
 .pill-green { background: var(--green); color: var(--bg); }
-.pill-blue { background: rgba(0, 180, 255, 0.14); color: var(--blue); }
-.pill-purple { background: rgba(168, 85, 247, 0.14); color: var(--purple); }
-.pill-amber { background: rgba(245, 180, 60, 0.14); color: #f5b43c; }
-.pill-outline { background: rgba(255,255,255,0.05); color: var(--muted); border: 1px solid var(--card-border); }
+.pill-blue { background: rgba(15, 118, 110, 0.13); color: var(--blue); }
+.pill-purple { background: rgba(161, 98, 7, 0.11); color: var(--purple); }
+.pill-amber { background: rgba(245, 180, 60, 0.20); color: #f5b43c; }
+.pill-outline { background: rgba(36,33,28,0.04); color: var(--muted); border: 1px solid var(--card-border); }
 
 /* ============================================================
    HERO
@@ -702,7 +701,7 @@ section { position: relative; z-index: 1; }
   position: absolute;
   top: 10%; left: -10%;
   width: 620px; height: 620px;
-  background: radial-gradient(circle, rgba(123, 92, 255, 0.16), transparent 65%);
+  background: radial-gradient(circle, rgba(194, 65, 12, 0.10), transparent 65%);
   filter: blur(20px);
   z-index: -1;
   pointer-events: none;
@@ -752,7 +751,7 @@ section { position: relative; z-index: 1; }
 .stat-num {
   font-size: 38px;
   font-weight: 800;
-  color: #fff;
+  color: var(--text);
   letter-spacing: -1px;
 }
 .stat-label { color: var(--muted); font-size: 13px; margin-top: 2px; }
@@ -774,7 +773,7 @@ section { position: relative; z-index: 1; }
   position: absolute;
   inset: 0;
   border-radius: var(--radius);
-  background: radial-gradient(circle 180px at var(--mx, 50%) var(--my, 50%), rgba(255,255,255,0.08), transparent 60%);
+  background: radial-gradient(circle 180px at var(--mx, 50%) var(--my, 50%), rgba(36,33,28,0.07), transparent 60%);
   opacity: 0;
   transition: opacity .3s;
   pointer-events: none;
@@ -782,9 +781,9 @@ section { position: relative; z-index: 1; }
 .card:hover .spec { opacity: 1; }
 
 .card.tilt:hover { box-shadow: 0 18px 50px rgba(0, 0, 0, 0.5); }
-.card-green:hover  { border-color: rgba(123, 92, 255, 0.4); box-shadow: 0 18px 50px rgba(123, 92, 255, 0.18); }
-.card-blue:hover   { border-color: rgba(0, 180, 255, 0.4); box-shadow: 0 18px 50px rgba(0, 180, 255, 0.18); }
-.card-purple:hover { border-color: rgba(168, 85, 247, 0.4); box-shadow: 0 18px 50px rgba(168, 85, 247, 0.18); }
+.card-green:hover  { border-color: rgba(194, 65, 12, 0.35); box-shadow: 0 18px 50px rgba(194, 65, 12, 0.14); }
+.card-blue:hover   { border-color: rgba(15, 118, 110, 0.45); box-shadow: 0 18px 50px rgba(15, 118, 110, 0.15); }
+.card-purple:hover { border-color: rgba(161, 98, 7, 0.32); box-shadow: 0 18px 50px rgba(161, 98, 7, 0.14); }
 
 .card-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
 .card h3 { font-size: 20px; font-weight: 600; }
@@ -798,9 +797,9 @@ section { position: relative; z-index: 1; }
    FEATURED — HSIP
    ============================================================ */
 .hsip-card {
-  border: 1px solid rgba(123, 92, 255, 0.28);
+  border: 1px solid rgba(194, 65, 12, 0.30);
   background:
-    radial-gradient(circle at 80% 0%, rgba(123, 92, 255, 0.08), transparent 50%),
+    radial-gradient(circle at 80% 0%, rgba(194, 65, 12, 0.07), transparent 50%),
     var(--card-bg);
   border-radius: 22px;
   padding: 40px;
@@ -839,7 +838,7 @@ section { position: relative; z-index: 1; }
   position: absolute;
   inset: -2px;
   border-radius: 11px;
-  background: conic-gradient(from 0deg, var(--green), #c4a3ff, var(--blue), var(--green));
+  background: conic-gradient(from 0deg, var(--green), #E8C9B5, var(--blue), var(--green));
   z-index: -1;
   animation: spin 3s linear infinite;
 }
@@ -851,13 +850,13 @@ section { position: relative; z-index: 1; }
   background: var(--green);
   z-index: -1;
 }
-.btn-glow:hover { transform: scale(1.04); box-shadow: 0 0 24px rgba(123, 92, 255, 0.6); }
+.btn-glow:hover { transform: scale(1.04); box-shadow: 0 0 24px rgba(194, 65, 12, 0.55); }
 @keyframes spin { to { transform: rotate(360deg); } }
 
 /* terminal */
 .terminal {
   background: #0a0f1a;
-  border: 1px solid rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(36, 33, 28, 0.06);
   border-radius: 14px;
   padding: 18px 20px;
   font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
@@ -868,7 +867,7 @@ section { position: relative; z-index: 1; }
   box-shadow: 0 20px 60px rgba(0,0,0,0.5);
 }
 .term-bar { display: flex; gap: 7px; margin-bottom: 16px; }
-.term-bar span { width: 11px; height: 11px; border-radius: 50%; background: rgba(255,255,255,0.18); }
+.term-bar span { width: 11px; height: 11px; border-radius: 50%; background: rgba(194,65,12,0.10); }
 .term-bar span:first-child { background: #ff5f57; }
 .term-bar span:nth-child(2) { background: #febc2e; }
 .term-bar span:nth-child(3) { background: #28c840; }
@@ -898,7 +897,7 @@ section { position: relative; z-index: 1; }
 .codemap {
   border: 1px solid var(--card-border);
   border-left: 4px solid var(--green);
-  background: rgba(123, 92, 255, 0.04);
+  background: rgba(194, 65, 12, 0.05);
   border-radius: 14px;
   padding: 34px;
 }
@@ -919,7 +918,7 @@ section { position: relative; z-index: 1; }
   border: none; border-radius: 8px; padding: 9px 15px; cursor: pointer;
   font-family: inherit; transition: box-shadow .2s, transform .2s;
 }
-.copy-btn:hover { box-shadow: 0 0 18px rgba(123,92,255,0.45); transform: translateY(-1px); }
+.copy-btn:hover { box-shadow: 0 0 18px rgba(194,65,12,0.35); transform: translateY(-1px); }
 .code-body {
   max-height: 0; overflow: hidden;
   transition: max-height .4s ease;
@@ -928,7 +927,7 @@ section { position: relative; z-index: 1; }
 .codemap pre {
   margin-top: 16px;
   background: #0a0f1a;
-  border: 1px solid rgba(255,255,255,0.07);
+  border: 1px solid rgba(36,33,28,0.06);
   border-radius: 10px;
   padding: 20px;
   font-family: 'JetBrains Mono', ui-monospace, monospace;
@@ -952,7 +951,7 @@ section { position: relative; z-index: 1; }
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(45deg, transparent 40%, rgba(255,255,255,0.06) 50%, transparent 60%);
+  background: linear-gradient(45deg, transparent 40%, rgba(36,33,28,0.05) 50%, transparent 60%);
   background-size: 250% 250%;
   animation: shimmer 2.5s linear infinite;
   pointer-events: none;
@@ -976,9 +975,9 @@ section { position: relative; z-index: 1; }
   border-radius: 50%;
   border: 2px solid var(--green);
   object-fit: cover;
-  box-shadow: 0 0 26px rgba(123, 92, 255, 0.35);
+  box-shadow: 0 0 26px rgba(194, 65, 12, 0.28);
 }
-.about-name { font-size: 22px; font-weight: 700; color: #fff; margin-top: 20px; }
+.about-name { font-size: 22px; font-weight: 700; color: var(--text); margin-top: 20px; }
 .about-handle { color: var(--muted); font-size: 14px; margin-top: 2px; }
 .about-bio { color: var(--muted); margin-top: 16px; font-size: 15px; max-width: 440px; }
 
@@ -991,9 +990,9 @@ section { position: relative; z-index: 1; }
   padding: 18px 20px;
   transition: border-color .25s, transform .25s, background .25s;
 }
-.contact-row:hover { border-color: rgba(123,92,255,0.35); transform: translateX(4px); background: rgba(255,255,255,0.05); }
+.contact-row:hover { border-color: rgba(194,65,12,0.28); transform: translateX(4px); background: rgba(36,33,28,0.04); }
 .contact-row .ico { font-size: 22px; line-height: 1.4; }
-.contact-row .label { font-weight: 600; color: #fff; font-size: 15px; }
+.contact-row .label { font-weight: 600; color: var(--text); font-size: 15px; }
 .contact-row .note { color: var(--muted); font-size: 13.5px; margin-top: 3px; }
 
 /* ============================================================
@@ -1042,7 +1041,7 @@ footer a:hover { color: var(--text); }
     top: 64px; left: 0; right: 0;
     flex-direction: column;
     gap: 0;
-    background: rgba(5,7,15,0.96);
+    background: rgba(255,255,255,0.94);
     backdrop-filter: blur(12px);
     padding: 8px 28px 16px;
     transform: translateY(-120%);
@@ -1088,57 +1087,6 @@ footer a:hover { color: var(--text); }
   .deal { opacity: 1; transform: none; }
 }
 
-.hero-biz { display: inline-block; margin-top: 1.2rem; color: #2fd4b5; font-size: .95rem; font-weight: 600; text-decoration: none; }
-.hero-biz:hover { text-decoration: underline; }
-
-/* ==================== NEGOCIO (Automatiza Tu Negocio, ES) ==================== */
-#negocio { --biz: #2fd4b5; }
-#negocio .biz-kicker {
-  display: inline-flex; align-items: center; gap: 8px;
-  border: 1px solid rgba(47,212,181,.35); color: var(--biz);
-  font-size: .82rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
-  padding: 7px 14px; border-radius: 999px; margin-bottom: 1.1rem;
-}
-#negocio .biz-sub { color: var(--muted); max-width: 46rem; margin-top: .8rem; font-size: 1.05rem; }
-#negocio .biz-trust { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 1.4rem; padding: 0; list-style: none; }
-#negocio .biz-trust li { font-size: .9rem; color: var(--muted); }
-#negocio .biz-trust li b { color: var(--biz); font-weight: 600; }
-#negocio .svc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-top: 2.2rem; }
-#negocio .svc {
-  background: var(--card-bg); border: 1px solid var(--card-border);
-  border-radius: var(--radius); padding: 24px;
-}
-#negocio .svc h3 { font-size: 1.12rem; margin-bottom: 8px; }
-#negocio .svc p { color: var(--muted); font-size: .94rem; margin-bottom: 14px; }
-#negocio .svc ul { list-style: none; margin-bottom: 16px; padding: 0; }
-#negocio .svc li { padding: 4px 0 4px 22px; position: relative; font-size: .9rem; color: var(--muted); }
-#negocio .svc li::before { content: "\2714"; position: absolute; left: 0; color: var(--biz); font-size: .75rem; }
-#negocio .svc-price { font-weight: 700; font-size: 1rem; color: var(--biz); }
-#negocio .svc-price small { color: var(--muted); font-weight: 500; font-size: .82rem; }
-#negocio .biz-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin-top: 1.8rem; }
-#negocio .biz-step { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--radius); padding: 22px; }
-#negocio .biz-step .n { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--biz); color: #04150f; font-weight: 800; font-size: .95rem; margin-bottom: 12px; }
-#negocio .biz-step h3 { font-size: 1.05rem; margin-bottom: 6px; }
-#negocio .biz-step p { color: var(--muted); font-size: .92rem; }
-#negocio .biz-faq details { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 14px; margin-bottom: 10px; overflow: hidden; }
-#negocio .biz-faq summary { cursor: pointer; list-style: none; padding: 16px 20px; font-weight: 600; font-size: .98rem; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-#negocio .biz-faq summary::-webkit-details-marker { display: none; }
-#negocio .biz-faq summary::after { content: "+"; font-size: 1.3rem; color: var(--biz); flex: none; }
-#negocio .biz-faq details[open] summary::after { content: "\2013"; }
-#negocio .biz-faq details p { padding: 0 20px 16px; color: var(--muted); font-size: .92rem; }
-#negocio .biz-cta {
-  margin-top: 2.4rem; text-align: center;
-  background: linear-gradient(135deg, rgba(47,212,181,.12), rgba(123,92,255,.10));
-  border: 1px solid rgba(47,212,181,.30); border-radius: var(--radius); padding: 40px 24px;
-}
-#negocio .biz-cta h3 { font-size: 1.5rem; margin-bottom: 10px; }
-#negocio .biz-cta p { color: var(--muted); max-width: 34rem; margin: 0 auto 22px; }
-#negocio .biz-about { margin-top: 2.2rem; border-left: 3px solid var(--biz); padding-left: 18px; }
-#negocio .biz-about h3 { font-size: 1.1rem; margin-bottom: 6px; }
-#negocio .biz-about p { color: var(--muted); font-size: .94rem; max-width: 60ch; }
-#negocio .btn-biz { background: var(--biz); color: #04150f; }
-#negocio .btn-biz:hover { background: #25b89c; }
-
 </style>
 </head>
 <body>
@@ -1161,7 +1109,7 @@ footer a:hover { color: var(--text); }
       <li><a href="#education">Education</a></li>
       <li><a href="#lab">Lab</a></li>
       <li><a href="#tools">Tools</a></li>
-      <li><a href="#negocio">Negocio</a></li>
+      <li><a href="https://rewired89.github.io/automatiza-tu-negocio/" target="_blank" rel="noopener noreferrer">Negocio</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <a class="nav-cta" href="#contact" data-accent="green">🔐 Get HSIP License</a>
@@ -1179,7 +1127,7 @@ footer a:hover { color: var(--text); }
       <span class="word">to</span> <span class="word">be</span> <span class="word">trusted.</span>
     </h1>
     <p class="hero-sub reveal">Security infrastructure, AI governance, and interactive learning — built solo, shipped to production.</p>
-    <a class="hero-biz reveal" data-delay="90" href="#negocio">¿Negocio hispano? Apps y sistemas a la medida, en español →</a>
+    <a class="hero-biz reveal" data-delay="90" href="https://rewired89.github.io/automatiza-tu-negocio/" target="_blank" rel="noopener noreferrer">¿Negocio hispano? Apps de pedidos para restaurantes, en español →</a>
     <div class="hero-ctas reveal" data-delay="120">
       <a class="btn btn-green" href="https://hsip-1phase-production.up.railway.app" target="_blank" rel="noopener noreferrer" data-accent="green">✨ Try HSIP Free →</a>
       <a class="btn btn-outline" href="#tools" data-accent="green">Explore Projects ↓</a>
@@ -1195,7 +1143,7 @@ footer a:hover { color: var(--text); }
 
 <!-- ==================== FEATURED — HSIP ==================== -->
 <section class="section-pad" id="tools">
-  <div class="para-glow" style="top:0; right:-8%; width:480px; height:480px; background:radial-gradient(circle, rgba(123,92,255,0.12), transparent 65%);"></div>
+  <div class="para-glow" style="top:0; right:-8%; width:480px; height:480px; background:radial-gradient(circle, rgba(194,65,12,0.10), transparent 65%);"></div>
   <div class="wrap">
     <div class="hsip-card tilt card reveal" data-accent="green">
       <div class="spec"></div>
@@ -1237,7 +1185,7 @@ footer a:hover { color: var(--text); }
 
 <!-- ==================== SECURITY & PRIVACY ==================== -->
 <section class="section-pad" id="security">
-  <div class="para-glow" style="top:60px; left:-6%; width:420px; height:420px; background:radial-gradient(circle, rgba(123,92,255,0.10), transparent 65%);"></div>
+  <div class="para-glow" style="top:60px; left:-6%; width:420px; height:420px; background:radial-gradient(circle, rgba(194,65,12,0.08), transparent 65%);"></div>
   <div class="wrap">
     <div class="section-head reveal">
       <h2 class="section-title accent-line">Security &amp; Privacy</h2>
@@ -1383,7 +1331,7 @@ footer a:hover { color: var(--text); }
 
 <!-- ==================== CREATIVE & VISUALIZATION ==================== -->
 <section class="section-pad">
-  <div class="para-glow" style="top:40px; left:-6%; width:440px; height:440px; background:radial-gradient(circle, rgba(168,85,247,0.12), transparent 65%);"></div>
+  <div class="para-glow" style="top:40px; left:-6%; width:440px; height:440px; background:radial-gradient(circle, rgba(161,98,7,0.10), transparent 65%);"></div>
   <div class="wrap">
     <div class="section-head reveal">
       <h2 class="section-title accent-line purple">Experiments</h2>
@@ -1404,7 +1352,7 @@ footer a:hover { color: var(--text); }
       <p class="tagline">White-label online ordering for restaurants — their menu, their logo, no commissions.</p>
       <p class="desc">Demo app built for Automatiza Tu Negocio: full menu with photos, cart, simulated checkout, ES/EN toggle. One file per demo, no backend. Each client demo ships as its own folder inside this site's demos/ directory.</p>
       <div class="card-links">
-        <a class="btn btn-purple" href="./demos/restaurante/" target="_blank" rel="noopener noreferrer">Try demo →</a>
+        <a class="btn btn-purple" href="https://rewired89.github.io/automatiza-tu-negocio/demos/restaurante/" target="_blank" rel="noopener noreferrer">Try demo →</a>
         <a class="btn btn-ghost" href="./demos/" target="_blank" rel="noopener noreferrer">All demos →</a>
       </div>
     </article>
@@ -1454,7 +1402,7 @@ After generating CODEMAP.md, add the following to CLAUDE.md
 
 <!-- ==================== IN THE LAB ==================== -->
 <section class="section-pad" id="lab">
-  <div class="para-glow" style="top:0; right:-8%; width:480px; height:480px; background:radial-gradient(circle, rgba(168,85,247,0.10), transparent 65%);"></div>
+  <div class="para-glow" style="top:0; right:-8%; width:480px; height:480px; background:radial-gradient(circle, rgba(161,98,7,0.08), transparent 65%);"></div>
   <div class="wrap">
     <div class="section-head reveal">
       <h2 class="section-title">🔬 In the Lab</h2>
@@ -1506,116 +1454,9 @@ After generating CODEMAP.md, add the following to CLAUDE.md
   </div>
 </section>
 
-<!-- ==================== AUTOMATIZA TU NEGOCIO (ES) ==================== -->
-<section class="section-pad" id="negocio" lang="es">
-  <div class="para-glow" style="top:80px; right:-6%; width:460px; height:460px; background:radial-gradient(circle, rgba(47,212,181,0.10), transparent 65%);"></div>
-  <div class="wrap">
-
-    <div class="section-head reveal">
-      <span class="biz-kicker">Automatiza Tu Negocio · En español</span>
-      <h2 class="section-title">Apps y sistemas para negocios hispanos</h2>
-      <p class="biz-sub">Automatiza tu negocio. Te hablo en tu idioma. Construyo apps, sistemas de pedidos, citas y facturas a la medida para negocios hispanos en Estados Unidos. Sin tecnicismos, sin sorpresas: precio fijo por escrito antes de empezar. Primera consulta gratis.</p>
-      <ul class="biz-trust">
-        <li><b>✔</b> Todo en español, sin traductores</li>
-        <li><b>✔</b> Precio fijo por escrito antes de empezar</li>
-        <li><b>✔</b> Usted es dueño de su sistema y sus datos</li>
-        <li><b>✔</b> Soporte con una persona, no un robot</li>
-      </ul>
-      <div class="card-links" style="margin-top:1.4rem">
-        <a class="btn btn-biz" href="./demos/restaurante/" target="_blank" rel="noopener noreferrer">Ver demo: pedidos en línea →</a>
-      </div>
-    </div>
-
-    <!-- Servicios -->
-    <div class="svc-grid reveal">
-      <div class="svc">
-        <h3>Pedidos en línea para restaurantes</h3>
-        <p>Sus clientes ordenan desde el teléfono y usted recibe el pedido al instante. Deje de perder órdenes por teléfono ocupado.</p>
-        <ul>
-          <li>Menú digital con fotos y precios</li>
-          <li>Pedidos por la web, directo a su teléfono</li>
-          <li>Notificaciones de pedido listo</li>
-          <li>Sin comisiones de DoorDash ni Uber Eats</li>
-        </ul>
-        <div class="svc-price">desde $495 <small>· pago único</small></div>
-      </div>
-      <div class="svc">
-        <h3>Citas y reservas automáticas</h3>
-        <p>Para salones, barberías, consultorios, mecánicos. Sus clientes reservan solos y el sistema les recuerda su cita.</p>
-        <ul>
-          <li>Calendario de reservas 24/7</li>
-          <li>Recordatorios automáticos por texto</li>
-          <li>Lista de espera y cancelaciones</li>
-          <li>Vista del día para usted y sus empleados</li>
-        </ul>
-        <div class="svc-price">desde $395 <small>· pago único</small></div>
-      </div>
-      <div class="svc">
-        <h3>Facturas, recibos e inventario</h3>
-        <p>Facturas que se generan solas, recibos por correo o texto, y control simple de lo que entra y sale.</p>
-        <ul>
-          <li>Facturas automáticas con su logo</li>
-          <li>Registro de clientes y pagos</li>
-          <li>Reporte de ventas del día, semana y mes</li>
-          <li>Adiós al cuaderno y al Excel</li>
-        </ul>
-        <div class="svc-price">desde $395 <small>· pago único</small></div>
-      </div>
-      <div class="svc">
-        <h3>Página web profesional</h3>
-        <p>Para que lo encuentren en Google: su menú o servicios, horario, ubicación con mapa y un botón para llamarlo directo.</p>
-        <ul>
-          <li>Diseño a la medida con sus colores</li>
-          <li>Visible en Google Maps y búsquedas</li>
-          <li>Menú o catálogo fácil de actualizar</li>
-          <li>Botón de llamada directa</li>
-        </ul>
-        <div class="svc-price">desde $295 <small>· pago único</small></div>
-      </div>
-    </div>
-    <p style="margin-top:1.2rem;font-size:.95rem;color:var(--muted)">Cada proyecto incluye diseño a su medida, su propio dominio y hosting, capacitación en español, y 30 días de ajustes gratis. ¿Algo distinto? La cotización es gratis y sin compromiso.</p>
-
-    <!-- Proceso -->
-    <h3 style="margin-top:3rem;font-size:1.35rem">Así de simple funciona</h3>
-    <div class="biz-steps reveal">
-      <div class="biz-step"><span class="n">1</span><h3>Llamada gratis de 30 minutos</h3><p>Me cuenta cómo trabaja su negocio hoy. Le digo qué se puede automatizar y cuánto cuesta. Si no le conviene, se lo digo también.</p></div>
-      <div class="biz-step"><span class="n">2</span><h3>Propuesta con precio fijo</h3><p>Por escrito: qué voy a construir, cuándo lo entrego y el precio total. Ese precio no cambia. 50% para empezar, 50% al funcionar.</p></div>
-      <div class="biz-step"><span class="n">3</span><h3>Entrega y capacitación</h3><p>Le instalo todo, le enseño a su equipo en español, y tiene 30 días de ajustes incluidos. Soporte opcional desde $75/mes.</p></div>
-    </div>
-
-    <!-- Sobre mí (ES) -->
-    <div class="biz-about reveal">
-      <h3>Hola, soy Dayana Sánchez</h3>
-      <p>Llevo 3 años construyendo aplicaciones y sistemas, y estudio ingeniería de software en Miami Dade College — tecnología actual a precios justos, no tarifas de agencia grande. Trabajo directamente con cada cliente, en español, sin intermediarios: cuando usted llama, habla con la persona que construye su sistema. Mi promesa: si no le puedo ahorrar tiempo o dinero con lo que construyo, no se lo vendo.</p>
-    </div>
-
-    <!-- FAQ -->
-    <h3 style="margin-top:3rem;font-size:1.35rem">Preguntas que me hacen siempre</h3>
-    <div class="biz-faq reveal">
-      <details><summary>¿Ya tengo página de Facebook, para qué necesito esto?</summary><p>Facebook les habla a sus clientes, pero no trabaja por usted: no toma pedidos, no agenda citas, no genera facturas. Un sistema propio sí. Además, muchos clientes buscan en Google, no en Facebook, y allí una página web propia pesa mucho más.</p></details>
-      <details><summary>¿Cuánto tarda mi sistema?</summary><p>Una página web: 1 a 2 semanas. Un sistema de pedidos o citas: 2 a 4 semanas. Algo a la medida se cotiza con fecha exacta en la propuesta escrita.</p></details>
-      <details><summary>¿Qué costos hay después?</summary><p>Solo dominio y hosting: aproximadamente $10 a $25 al mes, a su nombre, así usted siempre es dueño de todo. El soporte mensual empieza en $75/mes y es opcional.</p></details>
-      <details><summary>No soy bueno con la tecnología, ¿me va a servir?</summary><p>Precisamente para usted lo construyo. Todo se maneja desde el teléfono, en español, con botones simples. La capacitación para usted y sus empleados viene incluida.</p></details>
-      <details><summary>¿Está lejos de mi negocio?</summary><p>No importa la ciudad. Todo se hace por llamadas y videollamadas en todo Estados Unidos. En Orlando y el centro de la Florida también puedo visitarlo en persona.</p></details>
-    </div>
-
-    <!-- CTA final -->
-    <!-- TODO-CONTACTO: reemplaza el teléfono y el correo aquí (texto Y href) -->
-    <div class="biz-cta reveal">
-      <h3>Su negocio trabaja duro. Que su sistema trabaje por usted.</h3>
-      <p>Llámame y en 30 minutos le digo exactamente qué se puede automatizar en su negocio y cuánto costaría. Gratis, en español, sin compromiso.</p>
-      <div class="card-links" style="justify-content:center">
-        <a class="btn btn-biz" href="tel:+140****0123">📞 (407) 555-0123</a>
-        <a class="btn btn-outline" href="mailto:hola@automatizatunegocio.net">✉ Escríbeme un correo</a>
-      </div>
-    </div>
-
-  </div>
-</section>
-
 <!-- ==================== CONTACT / ABOUT ==================== -->
 <section class="section-pad" id="contact">
-  <div class="para-glow" style="top:0; left:-6%; width:460px; height:460px; background:radial-gradient(circle, rgba(123,92,255,0.10), transparent 65%);"></div>
+  <div class="para-glow" style="top:0; left:-6%; width:460px; height:460px; background:radial-gradient(circle, rgba(194,65,12,0.08), transparent 65%);"></div>
   <div class="wrap">
     <div class="section-head reveal">
       <h2 class="section-title">Work With Me</h2>
