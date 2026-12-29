@@ -15,24 +15,15 @@ Single-page portfolio for **Rewired89** ("Builder Portfolio"). Hosted on GitHub 
 
 ## Repo layout
 
-- `index.html` (~2 MB): the entire site.
-- `CLAUDE.md`: this file.
+- `index.html`: main page, plain HTML with inline CSS (no longer a bundled file, edit it directly).
+- `assets/`: `site.js`, `avatar.webp`, self-hosted fonts.
+- `demos/index.html`: demos hub.
+- `demos/restaurante/`: restaurant ordering demo. Menu lives in the `CONFIG` object of its `index.html`, photos in `img/`. If a photo file is missing, the dish shows its emoji.
+- Photos still missing in `demos/restaurante/img/`: `tacos.jpg`, `pollo.jpg`, `bandeja.jpg`, `horchata.jpg`, `maracuya.jpg`, `cafe.jpg` (800x800, lowercase names, paths already wired).
 
-## How index.html works (important)
+Editing rule: never rewrite a whole file, change only what is needed.
 
-It is a **bundled file**, not plain HTML:
-
-1. Outer shell: loader, thumbnail SVG ("R89"), unpack script.
-2. `<script type="__bundler/manifest">`: base64 assets (one asset, uuid `0644195c-...`, referenced by the page as a `<script src>`).
-3. `<script type="__bundler/ext_resources">`: empty `[]`.
-4. `<script type="__bundler/template">`: the real page, stored as **one JSON string** (~60 KB) on a single long line. Inside it, `/` is escaped as `/` and quotes as `\"`.
-
-Editing rules:
-- To change page content, edit text inside the template string. Keep the escaping (`\"`, `\n`, `/`). Best done with a small Python script: load the JSON string, `str.replace` with an `assert count == 1`, dump it back. Never reformat or pretty-print the file.
-- Never rewrite the whole file. Change only the needed bytes.
-- Verify after edit: `git diff --stat` should show 1 line changed.
-
-## Page structure (inside the template)
+## Page structure (index.html)
 
 Sections by id: `tools` (hero + HSIP), `security`, `education`, `lab`, `contact`.
 
