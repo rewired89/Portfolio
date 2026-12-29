@@ -8,14 +8,14 @@ One site, two audiences, zero build step:
   HSIP and the technical projects.
 - **ES, Automatiza Tu Negocio**: separate site, linked from the nav and hero:
   https://rewired89.github.io/automatiza-tu-negocio/
-- **`demos/`** — one folder per client demo app. Today: `restaurante/`
-  (white-label online ordering, ES/EN). New demos go here.
+- **`demos/`**: demos hub. `restaurante/` is a redirect, the real demo lives in the
+  `automatiza-tu-negocio` repo.
 
 ## Layout
 
 - `index.html` — the whole site (styles + content)
 - `assets/` — site.js, avatar.webp, self-hosted fonts (Inter, JetBrains Mono)
-- `demos/<name>/` — each demo self-contained (own index.html + img/)
+- `demos/index.html`: demos hub, links to each demo
 
 ## Edit
 
