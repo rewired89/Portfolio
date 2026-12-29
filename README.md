@@ -6,9 +6,8 @@ One site, two audiences, zero build step:
 
 - **EN — builder portfolio** (`#security`, `#education`, `#tools`, `#lab`, `#contact`):
   HSIP and the technical projects.
-- **ES — Automatiza Tu Negocio** (`#negocio`): services with prices, process, FAQ
-  and contact for Hispanic small businesses. Real phone/email still pending —
-  search `TODO-CONTACTO` in `index.html` before sharing with clients.
+- **ES, Automatiza Tu Negocio**: separate site, linked from the nav and hero:
+  https://rewired89.github.io/automatiza-tu-negocio/
 - **`demos/`** — one folder per client demo app. Today: `restaurante/`
   (white-label online ordering, ES/EN). New demos go here.
 

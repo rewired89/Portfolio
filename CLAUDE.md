@@ -32,7 +32,7 @@ Sections by id: `tools` (hero + HSIP), `security`, `education`, `lab`, `contact`
 - **HSIP**: High Security Internet Protocol, flagship. Live: hsip-1phase-production.up.railway.app (ToS at `/tos.html`). Repo: rewired89/HSIP-1PHASE. Nav CTA "Get HSIP License".
 - **Security & Privacy**: AI_Sentinel, GlassBox, Outpost (open source CI gate), SDNS (enterprise, not marked open source). Outpost and SDNS link to their GitHub repos. Numen has no link yet (owner is fixing it first, do not add a broken one).
 - **Interactive Learning**: CyberGuide, LIBguide, BioGuide, PhysicsGuide, MathGuide, CircuitGuide, TradeGuide (GitHub Pages at rewired89.github.io/<Name>/).
-- **Experiments**: Parallax.
+- **Experiments**: Parallax, Restaurante demo. Its "Try demo" button, the nav "Negocio" link and the hero Spanish link go to the separate site `rewired89.github.io/automatiza-tu-negocio/`, which has its own copy of the demo and photos.
 - **In the Lab** (private, order matters): Acheron, Acheron-Nexus, NeuroCompass, Nyx, NyxOS, Numen (math engine), Predicta (local-first paper-mode prediction engine), Near (3D holographic calls).
 - **Work With Me** (contact, GitHub rewired89).
 - **Open source rule**: only claim open source per project. HSIP, NeuroCompass, Acheron and Predicta are NOT free. Never write "everything is open source".
@@ -41,7 +41,7 @@ All repos live under `github.com/rewired89`.
 
 ## Design tokens
 
-Dark theme. `--bg #050308`, `--green #7b5cff` (name is legacy, it is violet), `--blue #4f6bff`, `--purple #9a4dff`, `--text #ece9f6`, `--muted #9990ad`, card bg `rgba(255,255,255,.04)`, border `rgba(255,255,255,.08)`, radius 16px, max width 1180px. Accent classes: `data-accent="green|blue|purple"`, `.accent-line`, `.blue`, `.purple`. Fonts from Google Fonts.
+Dark violet theme (the owner asked for it back after a short white/terracotta version, do not switch to light). `--bg #050308`, `--green #7b5cff` (name is legacy, it is violet), `--blue #4f6bff`, `--purple #9a4dff`, `--text #ece9f6`, `--muted #9990ad`, card bg `rgba(255,255,255,.04)`, border `rgba(255,255,255,.08)`, radius 16px, max width 1180px. Accent classes: `data-accent="green|blue|purple"`, `.accent-line`, `.blue`, `.purple`. Fonts self-hosted in `assets/fonts/`. Hero Spanish link uses teal `#2fd4b5`.
 
 ## Style and process rules
 
