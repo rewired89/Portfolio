@@ -1,25 +1,24 @@
-# Rewired89 — Builder Portfolio
+# rewired89.github.io — Web Portfolio + Automatiza Tu Negocio
 
-Live: https://rewired89.github.io/myWebsite_portfolio/
+Live: https://rewired89.github.io/
 
-Plain static site: one `index.html`, one `assets/` folder. No build step, no framework.
+One site, two audiences, zero build step:
+
+- **EN — builder portfolio** (`#security`, `#education`, `#tools`, `#lab`, `#contact`):
+  HSIP and the technical projects.
+- **ES — Automatiza Tu Negocio** (`#negocio`): services with prices, process, FAQ
+  and contact for Hispanic small businesses. Real phone/email still pending —
+  search `TODO-CONTACTO` in `index.html` before sharing with clients.
+- **`demos/`** — one folder per client demo app. Today: `restaurante/`
+  (white-label online ordering, ES/EN). New demos go here.
 
 ## Layout
 
-- `index.html` — all content and styles (65 KB)
-- `assets/site.js` — scroll progress, reveal animations (vanilla JS, no libraries)
-- `assets/avatar.webp` — contact-section portrait (30 KB)
-- `assets/fonts/` — Inter + JetBrains Mono woff2 subsets, self-hosted
+- `index.html` — the whole site (styles + content)
+- `assets/` — site.js, avatar.webp, self-hosted fonts (Inter, JetBrains Mono)
+- `demos/<name>/` — each demo self-contained (own index.html + img/)
 
 ## Edit
 
-Open `index.html` in VSCode. Project cards live in their own `<section>` blocks
-(HSIP, Security & Privacy, Interactive Learning, Experiments, In the Lab).
-Change text, `git push`, done — GitHub Pages (Settings → Pages → branch `main`, root)
-republishes in about a minute.
-
-## Notes
-
-The site was rebuilt from a bundled 2 MB single-file export (Dec 2026):
-assets are now real files and the portrait is a 600 px WebP, so first paint
-needs only the HTML (~65 KB) instead of a 2 MB JavaScript unpack step.
+Open `index.html` in VSCode, edit, push. GitHub Pages (branch `main`, root)
+republishes GitHub-wide in about a minute.
